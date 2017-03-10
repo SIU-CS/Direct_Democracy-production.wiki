@@ -9,8 +9,8 @@
 * Meet more.
 * Communicate more.
 * Connect more.
-* Clarify what we are exactly working with earlier on.
 * Procrastinate less.
+* Clarify what we are exactly working with earlier on.
 
 # Actions
 * Define one meeting on standard hours once a week and a potential second one during the weekend. (_UPDATE: We have already defined and attended our first steady meeting!_)
